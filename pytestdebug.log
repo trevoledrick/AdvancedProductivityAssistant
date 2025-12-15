@@ -1,0 +1,963 @@
+versions pytest-9.0.2, python-3.14.0.final.0
+invocation_dir=/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+cwd=/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+args=('--debug',)
+
+  pytest_cmdline_main [hook]
+      config: <_pytest.config.Config object at 0x104263b60>
+    pytest_plugin_registered [hook]
+        plugin: <Session  exitstatus='<UNSET>' testsfailed=0 testscollected=0>
+        plugin_name: session
+        manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+    finish pytest_plugin_registered --> [] [hook]
+    pytest_configure [hook]
+        config: <_pytest.config.Config object at 0x104263b60>
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x1044306e0>
+          plugin_name: lfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x104431160>
+          plugin_name: nfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+    early skip of rewriting module: faulthandler [assertion]
+      pytest_plugin_registered [hook]
+          plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
+          plugin_name: legacypath-tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+    early skip of rewriting module: pdb [assertion]
+    early skip of rewriting module: cmd [assertion]
+    early skip of rewriting module: code [assertion]
+    early skip of rewriting module: socket [assertion]
+    early skip of rewriting module: _socket [assertion]
+    early skip of rewriting module: asyncio [assertion]
+    early skip of rewriting module: asyncio.base_events [assertion]
+    early skip of rewriting module: concurrent [assertion]
+    early skip of rewriting module: concurrent.futures [assertion]
+    early skip of rewriting module: concurrent.futures._base [assertion]
+    early skip of rewriting module: _interpreters [assertion]
+    early skip of rewriting module: ssl [assertion]
+    early skip of rewriting module: _ssl [assertion]
+    early skip of rewriting module: base64 [assertion]
+    early skip of rewriting module: asyncio.constants [assertion]
+    early skip of rewriting module: asyncio.coroutines [assertion]
+    early skip of rewriting module: asyncio.events [assertion]
+    early skip of rewriting module: contextvars [assertion]
+    early skip of rewriting module: asyncio.format_helpers [assertion]
+    early skip of rewriting module: _asyncio [assertion]
+    early skip of rewriting module: asyncio.base_futures [assertion]
+    early skip of rewriting module: asyncio.exceptions [assertion]
+    early skip of rewriting module: asyncio.base_tasks [assertion]
+    early skip of rewriting module: asyncio.futures [assertion]
+    early skip of rewriting module: asyncio.protocols [assertion]
+    early skip of rewriting module: asyncio.sslproto [assertion]
+    early skip of rewriting module: asyncio.transports [assertion]
+    early skip of rewriting module: asyncio.log [assertion]
+    early skip of rewriting module: asyncio.staggered [assertion]
+    early skip of rewriting module: asyncio.locks [assertion]
+    early skip of rewriting module: asyncio.mixins [assertion]
+    early skip of rewriting module: asyncio.tasks [assertion]
+    early skip of rewriting module: asyncio.queues [assertion]
+    early skip of rewriting module: asyncio.timeouts [assertion]
+    early skip of rewriting module: asyncio.trsock [assertion]
+    early skip of rewriting module: asyncio.graph [assertion]
+    early skip of rewriting module: asyncio.runners [assertion]
+    early skip of rewriting module: asyncio.streams [assertion]
+    early skip of rewriting module: asyncio.subprocess [assertion]
+    early skip of rewriting module: asyncio.taskgroups [assertion]
+    early skip of rewriting module: asyncio.threads [assertion]
+    early skip of rewriting module: asyncio.unix_events [assertion]
+    early skip of rewriting module: asyncio.base_subprocess [assertion]
+    early skip of rewriting module: asyncio.selector_events [assertion]
+    early skip of rewriting module: _pyrepl [assertion]
+    early skip of rewriting module: _pyrepl.utils [assertion]
+    early skip of rewriting module: _pyrepl.types [assertion]
+    early skip of rewriting module: _pyrepl.trace [assertion]
+    early skip of rewriting module: rlcompleter [assertion]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.PytestPluginManager object at 0x104262120>
+          plugin_name: 4364575008
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.Config object at 0x104263b60>
+          plugin_name: pytestconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.mark' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/mark/__init__.py'>
+          plugin_name: mark
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.main' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/main.py'>
+          plugin_name: main
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.runner' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/runner.py'>
+          plugin_name: runner
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.fixtures' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/fixtures.py'>
+          plugin_name: fixtures
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.helpconfig' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/helpconfig.py'>
+          plugin_name: helpconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.python' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/python.py'>
+          plugin_name: python
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.terminal' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/terminal.py'>
+          plugin_name: terminal
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.debugging' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/debugging.py'>
+          plugin_name: debugging
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unittest' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/unittest.py'>
+          plugin_name: unittest
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.capture' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/capture.py'>
+          plugin_name: capture
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.skipping' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/skipping.py'>
+          plugin_name: skipping
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.legacypath' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/legacypath.py'>
+          plugin_name: legacypath
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.tmpdir' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/tmpdir.py'>
+          plugin_name: tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.monkeypatch' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/monkeypatch.py'>
+          plugin_name: monkeypatch
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.recwarn' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/recwarn.py'>
+          plugin_name: recwarn
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.pastebin' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/pastebin.py'>
+          plugin_name: pastebin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.assertion' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/assertion/__init__.py'>
+          plugin_name: assertion
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.junitxml' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/junitxml.py'>
+          plugin_name: junitxml
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.doctest' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/doctest.py'>
+          plugin_name: doctest
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.cacheprovider' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/cacheprovider.py'>
+          plugin_name: cacheprovider
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setuponly' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/setuponly.py'>
+          plugin_name: setuponly
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setupplan' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/setupplan.py'>
+          plugin_name: setupplan
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.stepwise' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/stepwise.py'>
+          plugin_name: stepwise
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unraisableexception' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/unraisableexception.py'>
+          plugin_name: unraisableexception
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.threadexception' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/threadexception.py'>
+          plugin_name: threadexception
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.warnings' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/warnings.py'>
+          plugin_name: warnings
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.logging' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/logging.py'>
+          plugin_name: logging
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.reports' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/reports.py'>
+          plugin_name: reports
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.faulthandler' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/faulthandler.py'>
+          plugin_name: faulthandler
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.subtests' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/subtests.py'>
+          plugin_name: subtests
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <CaptureManager _method='fd' _global_capturing=<MultiCapture out=<FDCapture 1 oldfd=5 _state='suspended' tmpfile=<EncodedFile name="<_io.FileIO name=6 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> err=<FDCapture 2 oldfd=7 _state='suspended' tmpfile=<EncodedFile name="<_io.FileIO name=8 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> in_=<FDCapture 0 oldfd=3 _state='started' tmpfile=<_io.TextIOWrapper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>
+          plugin_name: capturemanager
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+          plugin_name: session
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x1044306e0>
+          plugin_name: lfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x104431160>
+          plugin_name: nfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
+          plugin_name: legacypath-tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.terminal.TerminalReporter object at 0x1044f3770>
+          plugin_name: terminalreporter
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.logging.LoggingPlugin object at 0x1044f3cb0>
+          plugin_name: logging-plugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+    finish pytest_configure --> [] [hook]
+    pytest_sessionstart [hook]
+        session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.PytestPluginManager object at 0x104262120>
+          plugin_name: 4364575008
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.config.Config object at 0x104263b60>
+          plugin_name: pytestconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.mark' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/mark/__init__.py'>
+          plugin_name: mark
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.main' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/main.py'>
+          plugin_name: main
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.runner' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/runner.py'>
+          plugin_name: runner
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.fixtures' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/fixtures.py'>
+          plugin_name: fixtures
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.helpconfig' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/helpconfig.py'>
+          plugin_name: helpconfig
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.python' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/python.py'>
+          plugin_name: python
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.terminal' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/terminal.py'>
+          plugin_name: terminal
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.debugging' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/debugging.py'>
+          plugin_name: debugging
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unittest' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/unittest.py'>
+          plugin_name: unittest
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.capture' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/capture.py'>
+          plugin_name: capture
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.skipping' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/skipping.py'>
+          plugin_name: skipping
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.legacypath' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/legacypath.py'>
+          plugin_name: legacypath
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.tmpdir' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/tmpdir.py'>
+          plugin_name: tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.monkeypatch' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/monkeypatch.py'>
+          plugin_name: monkeypatch
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.recwarn' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/recwarn.py'>
+          plugin_name: recwarn
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.pastebin' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/pastebin.py'>
+          plugin_name: pastebin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.assertion' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/assertion/__init__.py'>
+          plugin_name: assertion
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.junitxml' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/junitxml.py'>
+          plugin_name: junitxml
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.doctest' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/doctest.py'>
+          plugin_name: doctest
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.cacheprovider' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/cacheprovider.py'>
+          plugin_name: cacheprovider
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setuponly' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/setuponly.py'>
+          plugin_name: setuponly
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.setupplan' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/setupplan.py'>
+          plugin_name: setupplan
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.stepwise' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/stepwise.py'>
+          plugin_name: stepwise
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.unraisableexception' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/unraisableexception.py'>
+          plugin_name: unraisableexception
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.threadexception' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/threadexception.py'>
+          plugin_name: threadexception
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.warnings' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/warnings.py'>
+          plugin_name: warnings
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.logging' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/logging.py'>
+          plugin_name: logging
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.reports' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/reports.py'>
+          plugin_name: reports
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.faulthandler' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/faulthandler.py'>
+          plugin_name: faulthandler
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <module '_pytest.subtests' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/subtests.py'>
+          plugin_name: subtests
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <CaptureManager _method='fd' _global_capturing=<MultiCapture out=<FDCapture 1 oldfd=5 _state='suspended' tmpfile=<EncodedFile name="<_io.FileIO name=6 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> err=<FDCapture 2 oldfd=7 _state='suspended' tmpfile=<EncodedFile name="<_io.FileIO name=8 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> in_=<FDCapture 0 oldfd=3 _state='started' tmpfile=<_io.TextIOWrapper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>
+          plugin_name: capturemanager
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+          plugin_name: session
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x1044306e0>
+          plugin_name: lfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x104431160>
+          plugin_name: nfplugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
+          plugin_name: legacypath-tmpdir
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.terminal.TerminalReporter object at 0x1044f3770>
+          plugin_name: terminalreporter
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.logging.LoggingPlugin object at 0x1044f3cb0>
+          plugin_name: logging-plugin
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_plugin_registered [hook]
+          plugin: <_pytest.fixtures.FixtureManager object at 0x104b5c6e0>
+          plugin_name: funcmanage
+          manager: <_pytest.config.PytestPluginManager object at 0x104262120>
+      finish pytest_plugin_registered --> [] [hook]
+      pytest_report_header [hook]
+          config: <_pytest.config.Config object at 0x104263b60>
+          start_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+          startdir: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+      finish pytest_report_header --> [['rootdir: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant'], ['using: pytest-9.0.2']] [hook]
+    finish pytest_sessionstart --> [] [hook]
+    pytest_collection [hook]
+        session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+    perform_collect <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0> ['/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant'] [collection]
+        pytest_collectstart [hook]
+            collector: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+        finish pytest_collectstart --> [] [hook]
+        pytest_make_collect_report [hook]
+            collector: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+        processing argument CollectionArgument(path=PosixPath('/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant'), parts=[], parametrization=None, module_name=None, original_index=0) [collection]
+            pytest_collect_directory [hook]
+                path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+                parent: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+            finish pytest_collect_directory --> <Dir advanced-productivity-assistant> [hook]
+        finish pytest_make_collect_report --> <CollectReport '' lenresult=1 outcome='passed'> [hook]
+        pytest_collectreport [hook]
+            report: <CollectReport '' lenresult=1 outcome='passed'>
+        finish pytest_collectreport --> [] [hook]
+    genitems <Dir advanced-productivity-assistant> [collection]
+      pytest_collectstart [hook]
+          collector: <Dir advanced-productivity-assistant>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Dir advanced-productivity-assistant>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/.pytest_cache
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/.pytest_cache
+        finish pytest_ignore_collect --> True [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/README.md
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/README.md
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Dir advanced-productivity-assistant>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/README.md
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/README.md
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data
+            parent: <Dir advanced-productivity-assistant>
+        finish pytest_collect_directory --> <Dir data> [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/pytestdebug.log
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/pytestdebug.log
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Dir advanced-productivity-assistant>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/pytestdebug.log
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/pytestdebug.log
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/requirements.txt
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/requirements.txt
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Dir advanced-productivity-assistant>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/requirements.txt
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/requirements.txt
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src
+            parent: <Dir advanced-productivity-assistant>
+        finish pytest_collect_directory --> <Package src> [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests
+            parent: <Dir advanced-productivity-assistant>
+        finish pytest_collect_directory --> <Dir tests> [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv
+        finish pytest_ignore_collect --> True [hook]
+      finish pytest_make_collect_report --> <CollectReport '.' lenresult=3 outcome='passed'> [hook]
+    genitems <Dir data> [collection]
+      pytest_collectstart [hook]
+          collector: <Dir data>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Dir data>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data/habits.json
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data/habits.json
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Dir data>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data/habits.json
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/data/habits.json
+        finish pytest_collect_file --> [] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'data' lenresult=0 outcome='passed'> [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'data' lenresult=0 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+    genitems <Package src> [collection]
+      pytest_collectstart [hook]
+          collector: <Package src>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Package src>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/__init__.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package src>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/__init__.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/__pycache__
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/__pycache__
+        finish pytest_ignore_collect --> True [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker
+            parent: <Package src>
+        finish pytest_collect_directory --> <Package habit_tracker> [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer
+            parent: <Package src>
+        finish pytest_collect_directory --> <Package reflection_analyzer> [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils
+            parent: <Package src>
+        finish pytest_collect_directory --> <Package utils> [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_directory [hook]
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report
+            parent: <Package src>
+        finish pytest_collect_directory --> <Package weekly_report> [hook]
+      finish pytest_make_collect_report --> <CollectReport 'src' lenresult=4 outcome='passed'> [hook]
+    genitems <Package habit_tracker> [collection]
+      pytest_collectstart [hook]
+          collector: <Package habit_tracker>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Package habit_tracker>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/__init__.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package habit_tracker>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/__init__.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/__pycache__
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/__pycache__
+        finish pytest_ignore_collect --> True [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/models.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/models.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package habit_tracker>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/models.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/models.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/service.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/service.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package habit_tracker>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/service.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/service.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/storage.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/storage.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package habit_tracker>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/storage.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/storage.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package habit_tracker>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py
+          pytest_pycollect_makemodule [hook]
+              parent: <Package habit_tracker>
+              module_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py
+              path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py
+          finish pytest_pycollect_makemodule --> <Module test_run.py> [hook]
+        finish pytest_collect_file --> [<Module test_run.py>] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'src/habit_tracker' lenresult=1 outcome='passed'> [hook]
+    genitems <Module test_run.py> [collection]
+      pytest_collectstart [hook]
+          collector: <Module test_run.py>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Module test_run.py>
+      early skip of rewriting module: src [assertion]
+      early skip of rewriting module: src.habit_tracker [assertion]
+      find_module called for: src.habit_tracker.test_run [assertion]
+      matched test file '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py' [assertion]
+      found cached rewritten pyc for /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/habit_tracker/test_run.py [assertion]
+      early skip of rewriting module: src.habit_tracker.models [assertion]
+      early skip of rewriting module: src.habit_tracker.storage [assertion]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: @py_builtins
+            obj: <module 'builtins' (built-in)>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: @pytest_ar
+            obj: <module '_pytest.assertion.rewrite' from '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/venv/lib/python3.14/site-packages/_pytest/assertion/rewrite.py'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: date
+            obj: <class 'datetime.date'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: Habit
+            obj: <class 'src.habit_tracker.models.Habit'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: Frequency
+            obj: <enum 'Frequency'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: Unit
+            obj: <enum 'Unit'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: HabitStorage
+            obj: <class 'src.habit_tracker.storage.HabitStorage'>
+        finish pytest_pycollect_makeitem --> None [hook]
+        pytest_pycollect_makeitem [hook]
+            collector: <Module test_run.py>
+            name: main
+            obj: <function main at 0x104b57270>
+        finish pytest_pycollect_makeitem --> None [hook]
+      finish pytest_make_collect_report --> <CollectReport 'src/habit_tracker/test_run.py' lenresult=0 outcome='passed'> [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'src/habit_tracker/test_run.py' lenresult=0 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'src/habit_tracker' lenresult=1 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+    genitems <Package reflection_analyzer> [collection]
+      pytest_collectstart [hook]
+          collector: <Package reflection_analyzer>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Package reflection_analyzer>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer/__init__.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package reflection_analyzer>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/reflection_analyzer/__init__.py
+        finish pytest_collect_file --> [] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'src/reflection_analyzer' lenresult=0 outcome='passed'> [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'src/reflection_analyzer' lenresult=0 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+    genitems <Package utils> [collection]
+      pytest_collectstart [hook]
+          collector: <Package utils>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Package utils>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils/__init__.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package utils>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/utils/__init__.py
+        finish pytest_collect_file --> [] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'src/utils' lenresult=0 outcome='passed'> [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'src/utils' lenresult=0 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+    genitems <Package weekly_report> [collection]
+      pytest_collectstart [hook]
+          collector: <Package weekly_report>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Package weekly_report>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/__init__.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package weekly_report>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/__init__.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/__init__.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/README.md
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/README.md
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package weekly_report>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/README.md
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/README.md
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/__pycache__
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/__pycache__
+        finish pytest_ignore_collect --> True [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/models.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/models.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package weekly_report>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/models.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/models.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/service.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/service.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package weekly_report>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/service.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/service.py
+        finish pytest_collect_file --> [] [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/week_utils.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/week_utils.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Package weekly_report>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/week_utils.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/src/weekly_report/week_utils.py
+        finish pytest_collect_file --> [] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'src/weekly_report' lenresult=0 outcome='passed'> [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'src/weekly_report' lenresult=0 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'src' lenresult=4 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+    genitems <Dir tests> [collection]
+      pytest_collectstart [hook]
+          collector: <Dir tests>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Dir tests>
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/__pycache__
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/__pycache__
+        finish pytest_ignore_collect --> True [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            collection_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py
+        finish pytest_ignore_collect --> None [hook]
+        pytest_collect_file [hook]
+            parent: <Dir tests>
+            file_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py
+            path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py
+          pytest_pycollect_makemodule [hook]
+              parent: <Dir tests>
+              module_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py
+              path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py
+          finish pytest_pycollect_makemodule --> <Module test_weekly_report_service.py> [hook]
+        finish pytest_collect_file --> [<Module test_weekly_report_service.py>] [hook]
+      finish pytest_make_collect_report --> <CollectReport 'tests' lenresult=1 outcome='passed'> [hook]
+    genitems <Module test_weekly_report_service.py> [collection]
+      pytest_collectstart [hook]
+          collector: <Module test_weekly_report_service.py>
+      finish pytest_collectstart --> [] [hook]
+      pytest_make_collect_report [hook]
+          collector: <Module test_weekly_report_service.py>
+      find_module called for: test_weekly_report_service [assertion]
+      matched test file '/Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py' [assertion]
+      found cached rewritten pyc for /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant/tests/test_weekly_report_service.py [assertion]
+      finish pytest_make_collect_report --> <CollectReport 'tests/test_weekly_report_service.py' lenresult=0 outcome='passed'> [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'tests/test_weekly_report_service.py' lenresult=0 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport 'tests' lenresult=1 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+      pytest_collectreport [hook]
+          report: <CollectReport '.' lenresult=3 outcome='passed'>
+      finish pytest_collectreport --> [] [hook]
+      pytest_collection_modifyitems [hook]
+          session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+          config: <_pytest.config.Config object at 0x104263b60>
+          items: []
+      finish pytest_collection_modifyitems --> [] [hook]
+      pytest_collection_finish [hook]
+          session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+        pytest_report_collectionfinish [hook]
+            config: <_pytest.config.Config object at 0x104263b60>
+            items: []
+            start_path: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+            startdir: /Users/trevoledrick/dev/github/projects/advanced-productivity-assistant
+        finish pytest_report_collectionfinish --> [] [hook]
+      finish pytest_collection_finish --> [] [hook]
+    finish pytest_collection --> None [hook]
+    pytest_runtestloop [hook]
+        session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
+    finish pytest_runtestloop --> True [hook]
+    pytest_sessionfinish [hook]
+        session: <Session  exitstatus=<ExitCode.NO_TESTS_COLLECTED: 5> testsfailed=0 testscollected=0>
+        exitstatus: 5
+      pytest_terminal_summary [hook]
+          terminalreporter: <_pytest.terminal.TerminalReporter object at 0x1044f3770>
+          exitstatus: 5
+          config: <_pytest.config.Config object at 0x104263b60>
+      finish pytest_terminal_summary --> [] [hook]
+    finish pytest_sessionfinish --> [] [hook]
+    pytest_unconfigure [hook]
+        config: <_pytest.config.Config object at 0x104263b60>
+    finish pytest_unconfigure --> [] [hook]

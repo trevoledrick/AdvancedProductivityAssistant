@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Pytest
+.pytest_cache/
+pytestdebug.log
+
+# Data (runtime data)
+data/habits.json
+
+# OS / editor
+.DS_Store
+.vscode/
